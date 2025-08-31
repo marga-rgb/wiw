@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Monster University</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h1>Monster University</h1>
+                </div>
+                <nav>
+                    <button class="mobile-menu-btn">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                        <li><a href="#" id="logout-btn">Logout</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Dashboard Hero -->
+    <section class="dashboard-hero">
+        <div class="container">
+            <div class="welcome-message">
+                <h2>Welcome back, <span id="student-name">Student</span>!</h2>
+                <p>You have <span id="course-count">3</span> active courses and <span id="material-count">12</span> learning materials available.</p>
+            </div>
+            
+            <div class="dashboard-stats">
+                <div class="stat-card">
+                    <i class="fas fa-book"></i>
+                    <h3>Courses</h3>
+                    <p class="stat-number">3</p>
+                </div>
+                
+                <div class="stat-card">
+                    <i class="fas fa-file-alt"></i>
+                    <h3>Assignments</h3>
+                    <p class="stat-number">5</p>
+                </div>
+                
+                <div class="stat-card">
+                    <i class="fas fa-calendar"></i>
+                    <h3>Upcoming Events</h3>
+                    <p class="stat-number">2</p>
+                </div>
+                
+                <div class="stat-card">
+                    <i class="fas fa-trophy"></i>
+                    <h3>Achievements</h3>
+                    <p class="stat-number">4</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Courses Section -->
+    <section id="courses" class="courses-section">
+        <div class="container">
+            <h2>My Courses</h2>
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1501504905252-473c47e087f8?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Computer Science">
+                    </div>
+                    <div class="course-content">
+                        <h3>Introduction to Computer Science</h3>
+                        <p class="course-instructor">Prof. James Wilson</p>
+                        <div class="progress-container">
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 65%"></div>
+                            </div>
+                            <span>65% Complete</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Continue Learning</a>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Mathematics">
+                    </div>
+                    <div class="course-content">
+                        <h3>Advanced Calculus</h3>
+                        <p class="course-instructor">Dr. Sarah Johnson</p>
+                        <div class="progress-container">
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 40%"></div>
+                            </div>
+                            <span>40% Complete</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Continue Learning</a>
+                    </div>
+                </div>
+                
+                <div class="course-card">
+                    <div class="course-image">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Business">
+                    </div>
+                    <div class="course-content">
+                        <h3>Business Management</h3>
+                        <p class="course-instructor">Prof. Michael Brown</p>
+                        <div class="progress-container">
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 80%"></div>
+                            </div>
+                            <span>80% Complete</span>
+                        </div>
+                        <a href="#" class="btn btn-outline">Continue Learning</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Materials Section -->
+    <section id="books" class="materials-section">
+        <div class="container">
+            <h2>Learning Materials</h2>
+            
+            <div class="materials-filter">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Textbooks</button>
+                <button class="filter-btn">Lecture Notes</button>
+                <button class="filter-btn">Videos</button>
+                <button class="filter-btn">Assignments</button>
+            </div>
+            
+            <div class="materials-grid">
+                <div class="material-card">
+                    <div class="material-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Computer Science Fundamentals</h3>
+                    <p class="material-description">Complete textbook for Introduction to Computer Science course</p>
+                    <div class="material-meta">
+                        <span class="material-type">Textbook</span>
+                        <span class="material-date">Updated: 15 Sep 2023</span>
+                    </div>
+                    <a href="#" class="btn btn-download"><i class="fas fa-download"></i> Download</a>
+                </div>
+                
+                <div class="material-card">
+                    <div class="material-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <h3>Calculus Lecture Notes</h3>
+                    <p class="material-description">Weekly lecture notes for Advanced Calculus course</p>
+                    <div class="material-meta">
+                        <span class="material-type">Lecture Notes</span>
+                        <span class="material-date">Updated: 20 Sep 2023</span>
+                    </div>
+                    <a href="#" class="btn btn-download"><i class="fas fa-download"></i> Download</a>
+                </div>
+                
+                <div class="material-card">
+                    <div class="material-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Business Management Video Series</h3>
+                    <p class="material-description">Video lectures on modern business management techniques</p>
+                    <div class="material-meta">
+                        <span class="material-type">Video</span>
+                        <span class="material-date">Posted: 10 Sep 2023</span>
+                    </div>
+                    <a href="#" class="btn btn-download"><i class="fas fa-play"></i> Watch</a>
+                </div>
+                
+                <div class="material-card">
+                    <div class="material-icon">
+                        <i class="fas fa-tasks"></i>
+                    </div>
+                    <h3>Programming Assignment 3</h3>
+                    <p class="material-description">Data structures and algorithms programming assignment</p>
+                    <div class="material-meta">
+                        <span class="material-type">Assignment</span>
+                        <span class="material-date">Due: 30 Sep 2023</span>
+                    </div>
+                    <a href="#" class="btn btn-download"><i class="fas fa-download"></i> Download</a>
+                </div>
+                
+                <div class="material-card">
+                    <div class="material-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Business Case Studies</h3>
+                    <p class="material-description">Collection of real-world business case studies</p>
+                    <div class="material-meta">
+                        <span class="material-type">Textbook</span>
+                        <span class="material-date">Updated: 5 Sep 2023</span>
+                    </div>
+                    <a href="#" class="btn btn-download"><i class="fas fa-download"></i> Download</a>
+                </div>
+                
+                <div class="material-card">
+                    <div class="material-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <h3>Calculus Problem Sets</h3>
+                    <p class="material-description">Practice problems with solutions for calculus</p>
+                    <div class="material-meta">
+                        <span class="material-type">Lecture Notes</span>
+                        <span class="material-date">Updated: 18 Sep 2023</span>
+                    </div>
+                    <a href="#" class="btn btn-download"><i class="fas fa-download"></i> Download</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events Section -->
+    <section class="events-section">
+        <div class="container">
+            <h2>Upcoming Events</h2>
+            <div class="events-list">
+                <div class="event-item">
+                    <div class="event-date">
+                        <span class="event-day">28</span>
+                        <span class="event-month">Sep</span>
+                    </div>
+                    <div class="event-details">
+                        <h3>Midterm Examinations</h3>
+                        <p><i class="far fa-clock"></i> 9:00 AM - 12:00 PM</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Main Campus Hall</p>
+                    </div>
+                </div>
+                
+                <div class="event-item">
+                    <div class="event-date">
+                        <span class="event-day">05</span>
+                        <span class="event-month">Oct</span>
+                    </div>
+                    <div class="event-details">
+                        <h3>Guest Lecture: AI in Business</h3>
+                        <p><i class="far fa-clock"></i> 2:00 PM - 4:00 PM</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Technology Building, Room 302</p>
+                    </div>
+                </div>
+                
+                <div class="event-item">
+                    <div class="event-date">
+                        <span class="event-day">12</span>
+                        <span class="event-month">Oct</span>
+                    </div>
+                    <div class="event-details">
+                        <h3>Science Fair 2023</h3>
+                        <p><i class="far fa-clock"></i> 10:00 AM - 4:00 PM</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Science Center</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Student Support</h3>
+                    <p><i class="fas fa-envelope"></i> support@prestigeuniversity.edu</p>
+                    <p><i class="fas fa-phone"></i> (123) 456-7890</p>
+                    <p><i class="fas fa-clock"></i> Mon-Fri: 8:00 AM - 6:00 PM</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <p><a href="#courses">My Courses</a></p>
+                    <p><a href="#books">Learning Materials</a></p>
+                    <p><a href="#">Academic Calendar</a></p>
+                    <p><a href="#">Campus Resources</a></p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Monster University. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
